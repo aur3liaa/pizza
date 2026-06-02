@@ -1,0 +1,5 @@
+﻿customtkinter
+bcrypt
+Pillow
+requests
+python-docx
